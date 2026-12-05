@@ -1,4 +1,4 @@
 # demoproject
 This is my first GIT repository.
 <br>
-Author - Tusshar Gupta (Tata 1mg)
+Author - Tusshar Gupta (PM Tata 1mg)
